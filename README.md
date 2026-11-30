@@ -34,7 +34,7 @@ Os diagramas estão em [docs/diagramas.md](docs/diagramas.md).
 ```
 firmware/telegado/   código do ESP32
 backend/             servidor, banco SQLite e painel web (Python)
-app/                 projeto do aplicativo (.aia)
+app/                 arquivo do aplicativo (.apk)
 docs/                diagramas
 imagens/             fotos do circuito e prints
 ```
