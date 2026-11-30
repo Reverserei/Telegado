@@ -102,7 +102,7 @@ O computador e o ESP32 precisam estar na mesma rede, e o firewall deve permitir 
 
 | Histórico | Gráficos | Configurações |
 |---|---|---|
-| ![Histórico](imagens/prints/app-historico.jpg) | ![Gráficos](imagens/prints/app-graficos.jpg) | ![Configurações](imagens/prints/app-configuracoes.jpg) |
+| ![Histórico](imagens/prints/app-historico.jpeg) | ![Gráficos](imagens/prints/app-graficos.jpeg) | ![Configurações](imagens/prints/app-configuracoes.jpeg) |
 
 ### Painel web e banco de dados
 ![Painel web](imagens/prints/painel-web.png)
