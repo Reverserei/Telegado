@@ -50,7 +50,7 @@ flowchart TD
   U --> B
 ```
 
-## Proposta futura com LoRaWAN
+## Produto Real com LoRaWAN
 ```mermaid
 flowchart LR
   C1["Coleira 1"] --> GW["Gateway"]
