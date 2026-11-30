@@ -98,7 +98,7 @@ O computador e o ESP32 precisam estar na mesma rede, e o firewall deve permitir 
 ### Aplicativo
 | Animais | Painel do animal |
 |---|---|
-| ![Animais](imagens/prints/app-animais.jpg) | ![Painel](imagens/prints/app-painel.jpg) |
+| ![Animais](imagens/prints/app-animais.jpeg) | ![Painel](imagens/prints/app-painel.jpeg) |
 
 | Histórico | Gráficos | Configurações |
 |---|---|---|
