@@ -17,8 +17,8 @@ const char* NOME_COLEIRA = "TeleGado";         // sem aspas ou barra invertida
 #define PINO_B     32
 #define PINO_DHT   14
 #define PINO_BOTAO 19
-#define GPS_RX     16   // TX do GPS (RX2). Se usou o 26, troque para 26
-#define GPS_TX     17   // RX do GPS (TX2). Se usou o 27, troque para 27
+#define GPS_RX     26   // TX do GPS (RX2). Se usou o 26, troque para 26
+#define GPS_TX     27   // RX do GPS (TX2). Se usou o 27, troque para 27
 
 const bool ANODO_COMUM = false;
 
