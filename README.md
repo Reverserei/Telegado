@@ -72,10 +72,9 @@ Abra `http://localhost:8000`. O arquivo `telegado.db` é criado automaticamente.
 O computador e o ESP32 precisam estar na mesma rede, e o firewall deve permitir a conexão ao painel (porta 8000) na rede privada.
 
 ### 3. Aplicativo (Android)
-1. No [MIT App Inventor](https://ai2.appinventor.mit.edu), importe `app/TeleGadoV4.aia`.
-2. Gere o APK em **Build** e instale no celular.
-3. Pareie o celular com o dispositivo **TeleGado**.
-4. No app, abra um animal e toque em **Conectar**.
+1. Instale `app/TeleGado.apk`.
+2. Pareie o celular com o dispositivo **Telegado**.
+3. No app, abra um animal e toque em **Conectar**.
 
 ## Indicações do LED
 | LED | Significado |
