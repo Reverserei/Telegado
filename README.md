@@ -46,7 +46,7 @@ imagens/             fotos do circuito e prints
 | LED RGB: comum (cátodo comum) | GND |
 | DHT11: VCC / DATA / GND | 3V3 / GPIO14 / GND |
 | GPS: VCC / GND | VIN (5 V) / GND |
-| GPS: TX / RX | GPIO16 / GPIO17 |
+| GPS: TX / RX | GPIO26 / GPIO27 |
 | Botão power | GPIO19 e GND (pull-up interno) |
 
 DHT11 sem módulo: usar resistor de 10 kΩ entre DATA e VCC.
