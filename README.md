@@ -116,5 +116,5 @@ O computador e o ESP32 precisam estar na mesma rede, e o firewall deve permitir 
 - O botão power não corta a alimentação.
 - O painel não tem senha e usa HTTP: execute somente em uma rede de confiança.
 
-## Proposta futura
+## Produto Real
 Uso de **LoRaWAN** para várias coleiras (coleiras → gateway → servidor de rede → banco de dados → app), com sensor adequado à temperatura corporal e faixas definidas com orientação veterinária.
