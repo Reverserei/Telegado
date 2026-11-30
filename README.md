@@ -91,7 +91,7 @@ O computador e o ESP32 precisam estar na mesma rede, e o firewall deve permitir 
 - Registro no app e no banco: cerca de 15 s, além do início de alertas
 
 ## Circuito montado
-![Circuito montado](imagens/circuito/circuito.jpg)
+![Circuito montado](imagens/circuito/circuito.jpg.jpeg)
 
 ## Prints da aplicação
 
